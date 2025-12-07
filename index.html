@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Spiritual Bio-Hack Routine</title>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* মূল ডিজাইন স্টাইল (CSS) */
+        :root {
+            --primary-color: #2c3e50; /* গাঢ় স্লেট কালার */
+            --accent-color: #009688; /* টিল/ফিরোজা কালার */
+            --secondary-accent: #d4ac0d; /* হালকা গোল্ডেন */
+            --bg-color: #fdfdfd;
+            --light-gray: #ecf0f1;
+        }
+
+        body {
+            font-family: 'Hind Siliguri', sans-serif;
+            line-height: 1.6;
+            color: var(--primary-color);
+            background-color: #eef2f3;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: var(--bg-color);
+            padding: 40px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            border-radius: 8px;
+            border-top: 5px solid var(--accent-color);
+        }
+
+        /* হেডার সেকশন */
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            border-bottom: 2px solid var(--light-gray);
+            padding-bottom: 20px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+            color: var(--primary-color);
+            letter-spacing: 1px;
+        }
+
+        .bio-hack-icon {
+            font-size: 1.2em;
+            color: var(--accent-color);
+        }
+
+        header h2 {
+            margin: 10px 0 5px 0;
+            font-size: 1.2em;
+            font-weight: 600;
+        }
+
+        .sub-tags {
+            color: var(--accent-color);
+            font-weight: 600;
+            font-size: 0.9em;
+        }
+
+        /* রুটিন সেকশন স্টাইল */
+        .routine-section {
+            margin-bottom: 35px;
+            background: #fff;
+            padding: 20px;
+            border-left: 4px solid var(--secondary-accent);
+            border-radius: 4px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.03);
+        }
+
+        .section-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .section-icon {
+            font-size: 1.8em;
+            margin-right: 10px;
+        }
+
+        .section-title h3 {
+            margin: 0;
+            font-size: 1.4em;
+            color: var(--primary-color);
+        }
+
+        .section-tagline {
+            margin: 5px 0 0 0;
+            font-style: italic;
+            color: #666;
+            font-size: 0.95em;
+        }
+
+        /* চেকলিস্ট স্টাইল */
+        ul.checklist {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        ul.checklist li {
+            margin-bottom: 15px;
+            padding-left: 30px;
+            position: relative;
+        }
+
+        ul.checklist li::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 5px;
+            width: 18px;
+            height: 18px;
+            border: 2px solid var(--accent-color);
+            border-radius: 3px;
+            background-color: transparent;
+        }
+
+        strong {
+            color: var(--primary-color);
+            font-weight: 700;
+        }
+
+        /* ফুটার এবং লিংক স্টাইল */
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 1px solid var(--light-gray);
+        }
+
+        .quote {
+            font-size: 1.3em;
+            font-weight: 700;
+            color: var(--accent-color);
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        .author-info h4 {
+            margin: 5px 0;
+            font-size: 1.1em;
+        }
+
+        .author-title {
+            color: #666;
+            font-size: 0.9em;
+        }
+
+        .social-links {
+            margin-top: 15px;
+            font-weight: 600;
+        }
+        
+        /* লিংকের ডিজাইন */
+        .social-links a {
+            color: var(--accent-color);
+            text-decoration: none;
+            margin: 0 5px;
+            border-bottom: 1px dotted var(--accent-color);
+            transition: all 0.3s ease;
+        }
+
+        .social-links a:hover {
+            color: var(--primary-color);
+            border-bottom: 1px solid var(--primary-color);
+        }
+
+        @media print {
+            body {
+                background-color: #fff;
+                padding: 0;
+            }
+            .container {
+                box-shadow: none;
+                padding: 20px;
+                width: 100%;
+                border-top: none;
+            }
+            .routine-section {
+                page-break-inside: avoid;
+                box-shadow: none;
+                border: 1px solid #eee;
+                border-left: 4px solid var(--secondary-accent) !important;
+            }
+            ul.checklist li::before {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            /* প্রিন্টে লিংকগুলো যেন সুন্দর দেখায় (নীল কালার না হয়) */
+            .social-links a {
+                color: var(--primary-color);
+                text-decoration: none;
+                border: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>THE SPIRITUAL BIO-HACK <span class="bio-hack-icon">🧬</span></h1>
+        <h2>আপনার ব্রেইন ও আত্মাকে 'রিবুট' করার সাইন্টিফিক সুন্নাহ রুটিন</h2>
+        <div class="sub-tags">(Focus | Productivity | Spirituality)</div>
+    </header>
+
+    <div class="routine-section">
+        <div class="section-header">
+            <div class="section-icon">🌅</div>
+            <div class="section-title">
+                <h3>১. মর্নিং প্রোটোকল (The Morning Boot-up)</h3>
+                <p class="section-tagline">দিন শুরু হোক ডোপামিন দিয়ে নয়, প্রশান্তি দিয়ে।</p>
+            </div>
+        </div>
+        <ul class="checklist">
+            <li>
+                <strong>১. নো ফোন জোন (No Phone Zone):</strong> ঘুম ভাঙার প্রথম ২০ মিনিট ফোন হাতে নেবেন না। (ফোন ব্রেইনের স্ট্রেস হরমোন 'কর্টিসল' বাড়িয়ে দেয়)।
+            </li>
+            <li>
+                <strong>২. হাইড্রো-থেরাপি (Wudu):</strong> ঠান্ডা পানি দিয়ে ওযু করুন। এটি নার্ভাস সিস্টেমকে শান্ত করে এবং অলসতা দূর করে।
+            </li>
+            <li>
+                <strong>৩. স্পিরিচুয়াল গ্রাউন্ডিং (Tahajjud):</strong> মাত্র ২ রাকাত তাহাজ্জুদ। সিজদায় গিয়ে ব্রেইনের সমস্ত "Data" (টেনশন) আল্লাহর কাছে আপলোড করে দিন।
+            </li>
+            <li>
+                <strong>৪. অপটিক ফ্লো (Nature View):</strong> ফজর শেষে ৫ মিনিট আকাশ বা গাছের দিকে তাকান। ভোরের আলো আপনার 'Body Clock' ঠিক করে দেয়।
+            </li>
+        </ul>
+    </div>
+
+    <div class="routine-section" style="border-left-color: var(--accent-color);">
+        <div class="section-header">
+            <div class="section-icon">☀️</div>
+            <div class="section-title">
+                <h3>২. মিড-ডে ফোকাস (The Mid-Day Reset)</h3>
+                <p class="section-tagline">কাজের চাপে যখন ফোকাস হারিয়ে যায়।</p>
+            </div>
+        </div>
+        <ul class="checklist">
+            <li>
+                <strong>৫. সালাত মেডিটেশন (Salah as Anchor):</strong> যোহরের নামাজকে কেবল 'দায়িত্ব' ভাববেন না। এটি কাজের মাঝখানে ১০ মিনিটের 'ব্রেক'। ধীরস্থিরভাবে রুকু-সিজদা করুন।
+            </li>
+            <li>
+                <strong>৬. কাইলুলা (Power Nap):</strong> দুপুরের খাবারের পর ১০-১৫ মিনিটের তন্দ্রা (Power Nap)। এটি স্মৃতিশক্তি বাড়ায় (সুন্নাহ)।
+            </li>
+        </ul>
+    </div>
+
+    <div class="routine-section" style="border-left-color: var(--primary-color);">
+        <div class="section-header">
+            <div class="section-icon">🌙</div>
+            <div class="section-title">
+                <h3>৩. নাইট রুটিন (The System Shutdown)</h3>
+                <p class="section-tagline">আগামীকালের জন্য নিজেকে প্রস্তুত করা।</p>
+            </div>
+        </div>
+        <ul class="checklist">
+            <li>
+                <strong>৭. ডিজিটাল ডিটক্স (Digital Detox):</strong> ঘুমানোর ১ ঘণ্টা আগে ব্লু-লাইটের উৎস (মোবাইল/ল্যাপটপ) বন্ধ করুন।
+            </li>
+            <li>
+                <strong>৮. ওযু করে ঘুমানো (Sleep with Wudu):</strong> এটি আপনাকে দুঃস্বপ্ন থেকে বাঁচায় এবং প্রশান্তির ঘুম নিশ্চিত করে।
+            </li>
+            <li>
+                <strong>৯. মুহাসাবা (Self-Audit):</strong> চোখ বন্ধ করে ১ মিনিট ভাবুন— "আজকে আমি কি ম্যাপ অনুযায়ী চলেছি, নাকি পথ হারিয়েছিলাম?" আগামীকালের প্ল্যান সেট করুন।
+            </li>
+        </ul>
+    </div>
+
+    <footer>
+        <span class="quote">"আপনার রুটিনই আপনার ভবিষ্যৎ।"</span>
+        <div class="author-info">
+            <h4>এহতেশামুল হক নাঈম</h4>
+            <div class="author-title">ইসলামিক স্কলার | এআই সফটওয়্যার ইঞ্জিনিয়ার</div>
+            <div class="social-links">
+                <a href="https://www.facebook.com/naeemazhar2" target="_blank">Facebook</a>
+                | 
+                <a href="https://www.youtube.com/@IHTISHAMUL" target="_blank">YouTube</a>
+            </div>
+        </div>
+    </footer>
+</div>
+
+</body>
+</html>
